@@ -1,0 +1,17 @@
+{
+  "name": "tutorialpj",
+  "version": "1.0.0",
+  "description": "Tutorial project for learning TypeScript",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "tsc && node dist/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
